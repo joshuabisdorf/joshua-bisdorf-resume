@@ -7,6 +7,12 @@ same source with **XeLaTeX** to produce a downloadable PDF artifact.
 The generated PDF is not committed to this repository. Edit the `.tex`
 source files and use Overleaf or the build workflow to obtain a new PDF.
 
+## About Project
+
+The résumé is maintained as a small publishing project. Professional entries live in `content/`, shared commands and spacing rules live in `layout/`, and `resume.tex` assembles them into one document. This separation lets an editor update an experience bullet without adjusting every other entry that uses the same layout.
+
+For a content edit, change the relevant section, compile with XeLaTeX and inspect where the new text wraps. For a spacing change, review the full page because the same command can affect multiple sections. The Actions artifact provides a second way to inspect the PDF produced from a specific revision.
+
 ## Quick start (Overleaf)
 
 1. Import the repository into an Overleaf project.
